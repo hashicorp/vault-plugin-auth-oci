@@ -1,3 +1,10 @@
+## v0.22.2
+### December 4, 2026
+
+* VAULT-52854: chore: automated Go/dependency update via vault-plugin-release (#127)
+* VAULT-51873: cli: support custom binary names in help (#126)
+* Update changelog for v0.22.1 release (#125)
+
 ## v0.22.1
 ### October 23, 2026
 
